@@ -243,43 +243,6 @@ async function run() {
 
 
 
-
-    // app.get('/books/:id', async (req, res) => {
-    //     const id = req.params.id;
-    //     const result = await booksCollection.findOne({_id: new ObjectId(id)});
-    //     res.send(result);
-    // })
-
-
-    //     app.patch('/books/:id', async (req, res) => {
-    //     const id = req.params.id;
-    //     const updatedBook = req.body; 
-
-    //     const filter = { _id: new ObjectId(id) };
-    //     const updateDoc = {
-    //         $set: updatedBook      
-    //     };
-
-    //     const result = await booksCollection.updateOne(filter, updateDoc);
-    //     res.send(result);
-    // });
-
-    // app.patch('/books/:id', async (req, res) => {
-    //     const id = req.params.id;
-    //     const updatedBook = req.body;
-    //     const filter = {_id: new ObjectId(id)};
-    //     const updateDoc = {
-    //         $set: updatedBook
-    //     };
-    //     const result = await booksCollection.updateOne(filter, updateDoc);
-    //     res.send(result);
-    // })
-
-
-
-    // Send a ping to confirm a successful connection
-    // await client.db("admin").command({ ping: 1 });
-    // console.log("Pinged your deployment. You successfully connected to MongoDB!");
   } finally {
     // Ensures that the client will close when you finish/error
     // await client.close();
